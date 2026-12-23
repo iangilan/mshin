@@ -12,16 +12,7 @@
       <link href="css/theme.css" rel="stylesheet">
       <style>
          #cryoflow { clear: both; margin-bottom: 36px; scroll-margin-top: 16px; }
-         #cryoflow .demo-heading { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-bottom: 8px; }
-         #cryoflow h3 { margin: 0; }
-         #cryoflow .demo-link { display: inline-flex; align-items: center; gap: 5px; padding: 5px 0; }
-         #cryoflow .demo-panel { position: relative; background: #0a121b; color: #edf4fa; border-radius: 6px; overflow: hidden; margin-top: 16px; }
-         #cryoflow iframe { width: 100%; height: 720px; height: clamp(640px, calc(100vh - 170px), 850px); display: block; border: 0; }
-         #cryoflow .demo-wait { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; text-align: center; pointer-events: none; }
-         #cryoflow .demo-wait[hidden] { display: none; }
-         @media (max-width: 980px) {
-            #cryoflow iframe { height: clamp(740px, 90vh, 880px); }
-         }
+         #cryoflow img { display: block; width: 100%; max-width: 980px; height: auto; margin: 16px 0; border-radius: 6px; }
          /* Local preview when the site's Bootstrap files are unavailable. */
          .research-preview body { margin: 0; font: 16px/1.6 Arial, sans-serif; color: #253949; }
          .research-preview a { color: #126597; text-decoration: none; }
@@ -90,7 +81,7 @@
                   <li><a class="subhead" href="#scientific-computing"> Scientific Computing </a></li>
                   <li><a class="subhead" href="#scientific-machine-learning"> Scientific Machine Learning  </a></li>
                   <li><a class="subhead" href="#surrogate-modeling"> Surrogate Modeling </a></li>
-                  <li><a href="#cryoflow"> CryoFlow-GPU Demo </a></li>
+                  <li><a href="#cryoflow"> CryoFlow-GPU </a></li>
                   <!--
                   <li><a href="#Facilisis">Facilisis</a></li>
                   <li><a class="subhead" href="#Volutpat"> Volutpat </a></li>
@@ -209,42 +200,13 @@
          <div class="row-fluid">
             <section class="span8 offset4" id="cryoflow" aria-labelledby="cryoflow-title">
                <hr>
-               <div class="demo-heading">
-                  <h3 id="cryoflow-title">CryoFlow-GPU</h3>
-                  <a class="demo-link" href="demo/cryo-flow.html" target="_blank" rel="noopener">Open in new tab <span aria-hidden="true">&#8599;</span></a>
-               </div>
-               <p>Explore five minutes of simulated blood flow and temperature changes during hepatic cryoablation.
-                  Drag to rotate the vessels, or pause and move the timeline to inspect the freezing front.</p>
-               <div class="demo-panel">
-                  <iframe id="cryoflow-viewer" title="CryoFlow-GPU interactive 3D replay of hepatic cryoablation" allowfullscreen></iframe>
-                  <div class="demo-wait" role="status">Loading 3D replay (44 MB)…</div>
-               </div>
-               <noscript>Enable JavaScript to run the interactive 3D replay.</noscript>
+               <h3 id="cryoflow-title">CryoFlow-GPU</h3>
+               <p>This simulation shows how blood flow and temperature change over five minutes of hepatic cryoablation.
+                  The transparent liver surface reveals the vessels, and the cross section shows how the tissue cools around the probe.</p>
+               <img src="images/CryoFlow-GPU.gif" width="980" height="582" loading="lazy"
+                    alt="Simulated blood flow through the liver and a temperature map showing the freezing front expanding around the probe over 300 seconds.">
             </section>
          </div>
-         <script>
-            (function () {
-               var demo = document.getElementById('cryoflow');
-               var viewer = document.getElementById('cryoflow-viewer');
-               function loadDemo() {
-                  viewer.addEventListener('load', function () {
-                     demo.querySelector('.demo-wait').hidden = true;
-                  }, { once: true });
-                  viewer.src = demo.querySelector('.demo-link').href;
-               }
-               if ('IntersectionObserver' in window) {
-                  var observer = new IntersectionObserver(function (entries) {
-                     if (entries[0].isIntersecting) {
-                        observer.disconnect();
-                        loadDemo();
-                     }
-                  }, { rootMargin: '240px 0px' });
-                  observer.observe(demo);
-               } else {
-                  loadDemo();
-               }
-            })();
-         </script>
       </div>
       <footer id="footer">
          <div class="container-fluid">
