@@ -48,7 +48,7 @@ window.LAB = {
       "type": "Award",
       "en": "Youjin Kim has received an Honorable Mention at the 2026 National Undergraduate Fluid Engineering Competition.",
       "ko": "김유진 학생이 2026 전국 대학생 유체공학 경진대회에서 장려상을 수상했습니다.",
-      "url": "photos/20261113_competition_yjk.webp"
+      "url": "photos/20261113_competition_yjk_award.webp"
     },
     {
       "date": "2026-09-17",
@@ -180,7 +180,7 @@ window.LAB = {
       "en": "Thitiporn Sukpartcharoen (June)",
       "ko": "Thitiporn Sukpartcharoen (June)",
       "photo": "portraits/grad2.webp",
-      "email": "-@yonsei.ac.kr",
+      "email": "thitipornsukpart@gmail.com",
       "area_en": "Spatial Intelligence",
       "area_ko": "공간 지능",
       "role_en": "",
@@ -193,7 +193,7 @@ window.LAB = {
       "en": "Hyungjoon Juen",
       "ko": "전형준",
       "photo": "portraits/undergrad2_.webp",
-      "email": "sramredforce@naver.com",
+      "email": "fabsk02@yonsei.ac.kr",
       "area_en": "Surrogate Modeling, Neural Operators",
       "area_ko": "대리 모델링, 신경 연산자",
       "role_en": "",
