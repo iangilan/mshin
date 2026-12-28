@@ -444,7 +444,7 @@ window.LAB = {
     },
     {
       "year": "2027",
-      "type": "Journal",
+      "type": "Conference",
       "en": "NoteSSM: Reducing Local Representation Compression in Long Discharge Summaries via Hierarchical Multi-Span Modeling",
       "ko": "NoteSSM: 계층적 다중 구간 모델링으로 긴 퇴원 요약문의 국소 표현 압축 완화",
       "originalLang": "en",
@@ -454,7 +454,7 @@ window.LAB = {
     },
     {
       "year": "2026",
-      "type": "Journal",
+      "type": "Conference",
       "en": "CAFE+FNO: Fourier Kernel Generation via Multiplicative Feature Composition",
       "ko": "CAFE+FNO: 곱셈형 특징 결합을 통한 푸리에 커널 생성",
       "originalLang": "en",
