@@ -55,14 +55,14 @@ window.LAB = {
       "type": "Award",
       "en": "Nayoung Son has received the Excellence Award at the 2026 Gangwon Region AI·SW Festival Competition.",
       "ko": "손나영 학생이 2026 강원권 AI·SW 페스티벌 경진대회에서 우수상을 수상했습니다.",
-      "url": "https://sw.yonsei.ac.kr/board/%EC%88%98%EC%83%81-%EA%B3%B5%EC%A7%80-2026-%EA%B0%95%EC%9B%90%EA%B6%8C-AI%C2%B7SW-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EC%9A%B0%EC%88%98%EC%83%81-%EB%B0%8F-%ED%8A%B9%EB%B3%84%EC%83%81-%EC%88%98%EC%83%81-%EA%B3%B5%EC%A7%80"
+      "url": "photos/260917Nayoung.webp"
     },
     {
       "date": "2026-09-17",
       "type": "Award",
       "en": "Dongyun Lee has received the Special Award at the 2026 Gangwon Region AI·SW Festival Competition.",
       "ko": "이동윤 학생이 2026 강원권 AI·SW 페스티벌 경진대회에서 특별상을 수상했습니다.",
-      "url": "https://sw.yonsei.ac.kr/board/%EC%88%98%EC%83%81-%EA%B3%B5%EC%A7%80-2026-%EA%B0%95%EC%9B%90%EA%B6%8C-AI%C2%B7SW-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EC%9A%B0%EC%88%98%EC%83%81-%EB%B0%8F-%ED%8A%B9%EB%B3%84%EC%83%81-%EC%88%98%EC%83%81-%EA%B3%B5%EC%A7%80"
+      "url": "photos/260917Dongyun.webp"
     },
     {
       "date": "2026-08-25",
