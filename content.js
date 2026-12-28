@@ -951,6 +951,14 @@ window.LAB = {
       "original": "https://raw.githubusercontent.com/iangilan/mshin/0acd13a22c6a77c92bcd08608b6608019cbc6560/images/20261222_ksc.JPG"
     },
     {
+      "en": "Youjin Kim receives an award at the 2026 KSME National Undergraduate Fluid Engineering Competition",
+      "ko": "김유진 학생의 2026 대한기계학회 전국 대학생 유체공학 경진대회 수상",
+      "year": "2026",
+      "photo": "photos/20261113_competition_yjk_award.webp",
+      "thumbnail": "small/20261113_competition_yjk_award.webp",
+      "original": ""
+    },
+    {
       "en": "Youjin’s oral presentation at the 2026 National Undergraduate Fluid Engineering Competition, KSME",
       "ko": "김유진 학생의 2026 대한기계학회 전국 대학생 유체공학 경진대회 구두 발표",
       "year": "2026",
