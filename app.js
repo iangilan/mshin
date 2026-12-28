@@ -1,7 +1,7 @@
 "use strict";
 const $ = (s) => document.querySelector(s),
   all = (s) => [...document.querySelectorAll(s)];
-const data = window.LAB,
+let data = window.LAB,
   lab = data.lab[0],
   pi = data.pi[0];
 const pages = {
@@ -101,7 +101,8 @@ const header =
   "</button></div></header>";
 const maps = () =>
   ext(lab.naver, t("Naver Map", "네이버 지도")) + " · " + ext(lab.google, t("Google Maps", "구글 지도"));
-const footer =
+const headerStrings = strings.length;
+const makeFooter = () =>
   '<footer><div class="wrap foot"><div><a href="index.html"><img width="174" src="media/SciCoM_logo_white.png" alt="SciCoM Lab"></a><div class="campus">' +
   campus() +
   "</div>" +
@@ -124,6 +125,7 @@ const footer =
   "<br>" +
   maps() +
   "</div></div></footer>";
+const footer = makeFooter();
 function home() {
   const types = { Award: "수상", Paper: "논문", Grant: "연구비", Event: "행사", People: "구성원" };
   const items = data.news
