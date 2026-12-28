@@ -295,6 +295,55 @@ window.LAB = {
   ],
   "teaching": [
     {
+      "year": "2027",
+      "term": "Fall",
+      "en": "Advanced Modeling and Simulation (Grad)",
+      "ko": "고급 모델링 및 시뮬레이션 (대학원)",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Fall",
+      "en": "Numerical Analysis and Optimization",
+      "ko": "수치해석 및 최적화",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Fall",
+      "en": "Artificial Intelligence",
+      "ko": "인공지능",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Spring",
+      "en": "The World of University Studies – Mathematics in Everyday Life",
+      "ko": "대학학문의세계-세상속수학이야기",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Spring",
+      "en": "Calculus 1",
+      "ko": "미적분학 1",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Spring",
+      "en": "Modeling and Simulation",
+      "ko": "모델링 및 시뮬레이션",
+      "url": ""
+    },
+    {
+      "year": "2027",
+      "term": "Spring",
+      "en": "Numerical Partial Differential Equations",
+      "ko": "수치편미분방정식",
+      "url": ""
+    },
+    {
       "year": "2026",
       "term": "Fall",
       "en": "Advanced Modeling and Simulation (Grad)",

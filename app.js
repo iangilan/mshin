@@ -451,7 +451,7 @@ function teaching() {
         '"><h2>' +
         esc(y) +
         "</h2>" +
-        ["Fall", "Spring"]
+        ["Spring", "Fall"]
           .map((term) => {
             const courses = data.teaching.filter((c) => c.year === y && c.term === term);
             return courses.length
