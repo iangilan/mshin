@@ -468,7 +468,7 @@ window.LAB = {
       "en": "From Force Plates to the Edge: A Compact Transformer for Gait Classification with Temporal Attribution and 3D Visualization",
       "ko": "지면반력 측정판에서 엣지 기기까지: 시간별 기여도 분석과 3차원 시각화를 갖춘 경량 보행 분류 트랜스포머",
       "originalLang": "en",
-      "authors": "N. Son, J. Wang, S. Kim, and M. Shin",
+      "authors": "Y. Jung, N. Son, J. Wang, and M. Shin",
       "venue": "Submitted, 2026.",
       "url": ""
     },
