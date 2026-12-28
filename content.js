@@ -231,7 +231,7 @@ window.LAB = {
       "group": "member",
       "en": "Damyi Kim",
       "ko": "Damyi Kim",
-      "photo": "portraits/undergrad9.webp",
+      "photo": "portraits/85af097905d16d29f3a805831676ccab.webp",
       "email": "happydam7613@yonsei.ac.kr",
       "area_en": "Research Assistant",
       "area_ko": "연구 보조원",
