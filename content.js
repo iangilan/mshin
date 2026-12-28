@@ -243,7 +243,7 @@ window.LAB = {
     {
       "group": "member",
       "en": "Borah Kim",
-      "ko": "Borah Kim",
+      "ko": "김보라",
       "photo": "portraits/undergrad10.webp",
       "email": "violetborah005@yonsei.ac.kr",
       "area_en": "Medical and Industrial Big Data",
